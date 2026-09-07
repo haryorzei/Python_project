@@ -6,6 +6,9 @@ height = float(input("Enter your height(m): "))
 
 bmi = weight / (height * height)
 
+print(f"Hello {name}!")
+print(f"Your BMI is {bmi:.2f}")
+
 if bmi < 18.5:
     print("Category: Underweight")
 elif bmi < 25:
@@ -14,6 +17,3 @@ elif bmi < 30:
     print("Category: Overweight")
 else:
     print("Category: Obese")
-
-print(f"Hello {name}!")
-print(f"Your BMI is {bmi:.2f}")
